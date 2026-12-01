@@ -13,8 +13,9 @@ featured: false
 medium: ""
 methodology: >-
   The few numbers here come from the club's 2026 Play-Cricket scorecards (all
-  SNCC teams, 9 May to 5 September), which I scraped and cleaned for the
-  Tableau dashboard linked in the post.
+  SNCC teams, 9 May to 5 September). I scraped them with the help of my 2nd XI
+  captain, Abhishek, and cleaned them for the Tableau dashboard linked in the
+  post.
 sources:
   - label: "Stoke Newington CC scorecards, Play-Cricket, 2026 season"
   - label: "Photos and video: my own"
@@ -33,7 +34,7 @@ The thing nobody tells you about club cricket is how much of your week it takes 
 
 More often than I'd like to admit, I found myself just waiting for Saturday.
 
-And then Saturday would come, and it would be exactly what I'd been waiting for. A long day in the sun (and sometimes the rain), a game that could swing three or four times, tea in the interval, and a drink afterwards with people who'd been strangers in April.
+And then Saturday would come, and it would be exactly what I'd been waiting for. A long day in the sun (and sometimes the rain), a game that could swing three or four times, tea in the interval, and a drink afterwards with people who'd been strangers in April. And not to forget the lunches at the grounds, which were amazing.
 
 <figure class="chart-figure">
   <img src="/images/sncc_season_bat.jpg" alt="Pranav Arakkal in whites and pads, holding his bat on a dry London outfield under grey clouds." loading="lazy">
@@ -52,9 +53,15 @@ That's the beauty of club cricket. It's not really a sport you play, it's a comm
 
 ## A bit about my cricket
 
-I moved between the 1st, 2nd and 3rd XIs, batting mostly at five and bowling a bit of medium pace. I ended up with 514 runs, including a hundred against Wembley in August that I'll be happy about for a long time, plus 13 wickets and a few catches. Plenty of days went the other way too. I was out for 3 in my second game, and the 2nd XI lost more than we won in the games I played. That's club cricket as well.
+I moved between the 1st, 2nd and 3rd XIs, batting mostly at five and bowling a bit of medium pace. I ended up with 514 runs, 13 wickets and a few catches.
 
-The innings in the clip below was against Enfield in May, on the way to 67. It was the first time all season I felt like I belonged out there rather than just hoping.
+A few innings I'll remember. The first was against Enfield in May, 67 in a win, and the clip below is from that one. It was the first time all season I felt like I belonged out there rather than just hoping.
+
+In June, playing for the 3rds against Kenton, we were chasing 211 and I finished on 56 not out off 37 balls as we got there with six wickets to spare. That was the most fun I had with a bat all summer. In July against Finchley I made 66, but we lost by five wickets, which is a good reminder that a fifty doesn't always mean a happy drive home.
+
+And then there was 15 August, at home to Wembley. We batted first and I made 102 off 106 balls, my first hundred for the club. We got to 270 for 6 and bowled them out for 120. After three years away, reaching three figures felt like the moment the comeback was properly done.
+
+Plenty of days went the other way too. I was out for 3 in my second game, and the 2nd XI lost more than we won in the games I played. That's club cricket as well.
 
 <figure class="chart-figure">
   <video controls playsinline preload="metadata" poster="/images/sncc_season_video_poster.jpg" style="width:100%;display:block;border-radius:8px">
