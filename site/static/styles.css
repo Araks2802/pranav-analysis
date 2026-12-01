@@ -20,7 +20,7 @@
   --lime-dim:#9ac41f;
   --cyan:    #36d0c4;
   --cyan-dim:#1fa89e;
-  --red:     #ff3b30;   /* F1 accent */
+  --red:     #ff5d5d;
 
   --paper:   #f7f8fa;   /* off-white reading surface */
   --paper-ink: #11161f;
@@ -357,16 +357,3 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   .site-header, .site-footer, .related, .nav-toggle { display: none; }
   body { background: #fff; color: #000; }
 }
-
-/* ---- F1 section (red accent), mirroring the cricket (lime) and football (cyan) rules ---- */
-.accent-red { color: var(--red); }
-.kicker--red { background: rgba(255,59,48,.14); color: var(--red); }
-.primary-nav a[data-accent="red"]::after { background: var(--red); }
-.featured-card[data-accent="red"]:hover { border-color: var(--red); }
-.split-col[data-accent="red"] .more-link:hover { color: var(--red); }
-.section-f1 .chip.is-active { background: var(--red); border-color: var(--red); }
-.article-f1 .article-body a { color: var(--red); }
-.article-f1 .article-body blockquote { border-color: var(--red); }
-.article-f1 .stat-callout { border-left-color: var(--red); }
-.article-f1 .medium-link:hover, .article-f1 .back-link:hover { color: var(--red); }
-.article-f1 .source-list a { color: var(--red); }

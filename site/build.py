@@ -53,13 +53,6 @@ SECTIONS = {
         "filters": False,
         "blurb": "Player comparisons, tactical work and football data stories.",
     },
-    "f1": {
-        "name": "F1",
-        "accent": "red",
-        "categories": [],
-        "filters": False,
-        "blurb": "Qualifying, race pace and strategy, read from the timing data and car telemetry.",
-    },
 }
 
 WORDS_PER_MIN = 220
@@ -165,9 +158,6 @@ def load_articles():
                 "body_html": html,
                 "related": fm.get("related", []) or [],
                 "medium": fm.get("medium", ""),
-                # optional per-article scripts and styles (site paths), for interactive charts
-                "scripts": fm.get("scripts", []) or [],
-                "styles": fm.get("styles", []) or [],
             })
     # newest first
     articles.sort(key=lambda a: (a["date"] or dt.date.min), reverse=True)

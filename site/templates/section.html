@@ -51,7 +51,7 @@
   </div>
   <p class="no-results" hidden>No articles match that filter yet.</p>
   {% else %}
-  <p class="empty-note">More {{ meta.name if meta.name.isupper() or meta.name[-1].isdigit() else meta.name|lower }} analysis is on the way. The featured piece above is the first.</p>
+  <p class="empty-note">More {{ meta.name|lower }} analysis is on the way. The featured piece above is the first.</p>
   {% endif %}
 </section>
 

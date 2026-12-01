@@ -13,11 +13,7 @@
   "articleSection": {{ a.category|tojson }}
 }
 </script>
-{% for s in a.styles %}<link rel="stylesheet" href="{{ s }}">
-{% endfor %}
 {% endblock %}
-{% block scripts %}{% for s in a.scripts %}<script src="{{ s }}" defer></script>
-{% endfor %}{% endblock %}
 {% block content %}
 
 <article class="article" data-accent="{{ a.accent }}">
