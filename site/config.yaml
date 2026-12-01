@@ -1,13 +1,13 @@
 # Site-wide configuration. Edit these values and rebuild.
 title: "Pranav Arakkal — Sports Analytics"
 wordmark: "PRANAV ARAKKAL"
-tagline: "Data-driven cricket and football analysis"
+tagline: "Data-driven cricket, football and F1 analysis"
 # The absolute URL the site will live at once deployed. Used for SEO/OpenGraph
 # and the sitemap. Update to your real domain after you deploy.
 base_url: "https://pranav-analysis.arakkal-pranav.workers.dev"
 author: "Pranav Arakkal"
 description: >-
-  Independent cricket and football analysis — match breakdowns, player studies,
+  Independent cricket, football and F1 analysis — match breakdowns, player studies,
   tactical pieces and reproducible data projects, built on open data and
   transparent methods.
 # Contact / social links. Replace the placeholder email with your real address.
