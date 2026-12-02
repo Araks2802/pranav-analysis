@@ -408,7 +408,9 @@ def build(serve=False):
     pages_built = []
 
     # ---- Homepage --------------------------------------------------------- #
-    featured = next((a for a in articles if a["featured"]), articles[0] if articles else None)
+    # the newest post is always the featured one (articles are sorted newest first); the old
+    # "featured: true" front-matter flag is no longer used, so a pinned post can't go stale
+    featured = articles[0] if articles else None
     cricket_articles = [a for a in articles if a["section"] == "cricket"]
     football_articles = [a for a in articles if a["section"] == "football"]
     write(DIST / "index.html", env.get_template("home.html").render(
@@ -422,8 +424,7 @@ def build(serve=False):
     # ---- Section listing pages ------------------------------------------- #
     for section, meta in SECTIONS.items():
         sec_articles = [a for a in articles if a["section"] == section]
-        sec_featured = next((a for a in sec_articles if a["featured"]),
-                            sec_articles[0] if sec_articles else None)
+        sec_featured = sec_articles[0] if sec_articles else None   # newest post in the section
         rest = [a for a in sec_articles if a is not sec_featured]
         write(DIST / section / "index.html", env.get_template("section.html").render(
             section=section, meta=meta,
