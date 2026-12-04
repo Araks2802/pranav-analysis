@@ -357,3 +357,44 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   .site-header, .site-footer, .related, .nav-toggle { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* ---------- article tables ---------- */
+.article-body table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 1.75rem 0 2rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.article-body thead th {
+  background: var(--navy-2);
+  color: var(--lime);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.article-body tbody td {
+  padding: 0.8rem 1rem;
+  color: var(--ink-dim);
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: top;
+}
+.article-body tbody tr:last-child td { border-bottom: 0; }
+.article-body tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.02); }
+.article-body tbody tr:hover td { background: rgba(198, 244, 50, 0.05); }
+.article-body tbody td:first-child { color: var(--ink); font-weight: 600; }
+.article-body tbody td strong { color: var(--lime); font-weight: 700; }
+@media (max-width: 640px) {
+  .article-body table { font-size: 0.85rem; border-radius: 10px; }
+  .article-body thead th, .article-body tbody td { padding: 0.65rem 0.75rem; }
+}
