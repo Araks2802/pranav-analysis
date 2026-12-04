@@ -1,6 +1,6 @@
 ---
-title: "LSG Team Analysis 2027: Eight Wins in 21 at Home, and the Four Buys That Fix It"
-slug: "lsg-team-analysis-2027"
+title: "LSG Auction Analysis 2027"
+slug: "lsg-auction-analysis-2027"
 description: "IPL 2027 Auction Watch, part 1. Lucknow lost 10 of 14 in 2026, and in every defeat either their Nos. 4 and 5 or their death bowling was below par. They walk into Goa with the biggest purse in the room. Here is who they should buy, and why."
 standfirst: "Lucknow have the biggest purse at the auction, a home ground that visiting teams play better than they do, and two holes that showed up in every defeat last season. Part 1 of IPL 2027 Auction Watch: one team a day until Goa."
 date: 2026-12-04
@@ -27,6 +27,8 @@ related:
   - "who-delivers-when-it-matters"
   - "middle-overs-seamer-underappreciated-role"
 ---
+
+> **[See the presentation: LSG auction strategy 2027 (12 slides, PDF) →](/files/LSG_Auction_Strategy_2027.pdf)**
 
 Lucknow lost 10 of their 14 games in 2026. Go through those ten defeats one by one and the same two things keep turning up. Either the Nos. 4 and 5 didn't score, or the bowlers leaked runs in the last five overs. In every single defeat, at least one of the two was below the IPL average.
 
