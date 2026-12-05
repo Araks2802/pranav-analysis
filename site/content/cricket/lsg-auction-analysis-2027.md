@@ -30,7 +30,7 @@ related:
 
 > **[See the presentation: LSG auction strategy 2027 (12 slides, PDF) →](/files/LSG_Auction_Strategy_2027.pdf)**
 >
-> **[See the appendix: LSG auction strategy 2027 (15 slides, PDF) →](/files/LSG_Auction_Strategy_2027_Appendix.pdf)**
+> **[See the appendix: LSG auction strategy 2027 (14 slides, PDF) →](/files/LSG_Auction_Strategy_2027_Appendix.pdf)**
 
 Lucknow lost 10 of their 14 games in 2026. Go through those ten defeats one by one and the same two things keep turning up. Either the Nos. 4 and 5 didn't score, or the bowlers leaked runs in the last five overs. In every single defeat, at least one of the two was below the IPL average.
 
@@ -134,7 +134,9 @@ For each slot, I looked at five players. Here is who else made the list, and why
 | New ball | Deepak Chahar | Jaydev Unadkat (better at the death, 35), Ishant Sharma (38), Tushar Deshpande (expensive), Tripuresh Singh (uncapped) |
 | Overseas quick | Ottneil Baartman | Blessing Muzarabani (mostly T20Is), Riley Meredith, Adam Milne, Trent Boult |
 
-Why not Boult? He is 37, went for 11.6 an over in IPL 2026 and takes a wicket only every 19 balls. Why not Maheesh Theekshana, if they want an overseas spinner? He went for 9.8 an over in the IPL over the last two seasons and 12.5 at the death. If LSG want an overseas spinner at all, and Ekana says they don't need one, Dunith Wellalage is the better bet.
+Why not Boult? He is 37, went for 11.6 an over in IPL 2026 and takes a wicket only every 19 balls.
+
+We focused on the four most immediate problems. The other three slots can go on cheap back-ups.
 
 ## The 2027 XI
 
