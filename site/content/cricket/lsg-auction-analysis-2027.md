@@ -42,6 +42,8 @@ Fix those two and this is a different side. And Lucknow walk into Goa on 16 Dece
   <div class="stat-callout"><div class="stat-value">8 of 21</div><div class="stat-label">Home games won since 2024</div></div>
 </div>
 
+*Auction Watch focuses on the four most immediate needs for each team. LSG have seven slots, and some teams have even more to fill, but four buys are what would change the side. The rest can go on cheap back-ups.*
+
 ## The squad they take to Goa
 
 LSG have 18 players, five of them from overseas. Two came in by trade: Kuldeep Yadav from Delhi and Sam Curran from Rajasthan.
