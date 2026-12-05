@@ -29,6 +29,8 @@ related:
 ---
 
 > **[See the presentation: LSG auction strategy 2027 (12 slides, PDF) →](/files/LSG_Auction_Strategy_2027.pdf)**
+>
+> **[See the appendix: LSG auction strategy 2027 (15 slides, PDF) →](/files/LSG_Auction_Strategy_2027_Appendix.pdf)**
 
 Lucknow lost 10 of their 14 games in 2026. Go through those ten defeats one by one and the same two things keep turning up. Either the Nos. 4 and 5 didn't score, or the bowlers leaked runs in the last five overs. In every single defeat, at least one of the two was below the IPL average.
 
@@ -151,10 +153,10 @@ Why not Boult? He is 37, went for 11.6 an over in IPL 2026 and takes a wicket on
 | 11 | **Deepak Chahar** | New ball (buy) |
 | Impact | Mohsin Khan or Mayank Yadav | Pace |
 
-Baartman comes in for Curran, or for Inglis with Karun opening, when the pitch suits pace.
+Baartman comes in for Inglis, with Karun opening, when the pitch suits pace.
 
 ## Verdict
 
 LSG don't need stars. They need a No. 4 who can take on spin in the middle overs, someone to replace Shami's new-ball overs, an Indian opener and one more death bowler. Rana and Chahar are the two they must get. With the biggest purse in the room, they can afford to outbid anyone for both.
 
-*The full strategy deck, with every shortlist in detail, is [here as a PDF](/files/LSG_Auction_Strategy_2027.pdf).*
+*The full strategy deck is [here as a PDF](/files/LSG_Auction_Strategy_2027.pdf), and the appendix, with every shortlist in detail, is [here](/files/LSG_Auction_Strategy_2027_Appendix.pdf).*

@@ -330,15 +330,16 @@ def make_env(config):
 
 ANCHOR_TAG = re.compile(r'<a\b[^>]*>', re.IGNORECASE)
 EXTERNAL_HREF = re.compile(r'\bhref="(https?:)?//', re.IGNORECASE)
+PDF_HREF = re.compile(r'\bhref="[^"]+\.pdf(#[^"]*)?"', re.IGNORECASE)
 REL_ATTR = re.compile(r'\brel="([^"]*)"', re.IGNORECASE)
 
 
 def external_links_new_tab(html: str) -> str:
-    """Make every link to another site (http/https) open in a new tab.
-    Internal links (/cricket/, #main, mailto:) are left alone."""
+    """Make every link to another site (http/https), and every PDF, open in a new tab.
+    Other internal links (/cricket/, #main, mailto:) are left alone."""
     def fix(m):
         tag = m.group(0)
-        if not EXTERNAL_HREF.search(tag) or re.search(r'\btarget=', tag, re.I):
+        if not (EXTERNAL_HREF.search(tag) or PDF_HREF.search(tag)) or re.search(r'\btarget=', tag, re.I):
             return tag
         rel = REL_ATTR.search(tag)
         if rel:
