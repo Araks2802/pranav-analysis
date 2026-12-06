@@ -7,7 +7,7 @@ date: 2026-12-06
 category: "Data Stories"
 tags: ["IPL", "IPL 2027 auction", "Auction Watch"]
 cover: "/images/ipl_auction_analysis_2027_cover.png"
-cover_alt: "IPL Auction Analysis 2027: the ten team codes, LSG, MI, CSK, KKR, SRH, DC, RR, PBKS, RCB and GT, in their team colours on a dark background."
+cover_alt: "The logos of the ten IPL teams: Chennai Super Kings, Mumbai Indians, Royal Challengers Bengaluru, Kolkata Knight Riders, Gujarat Titans, Rajasthan Royals, Delhi Capitals, Punjab Kings, Lucknow Super Giants and Sunrisers Hyderabad, on a blue starry background."
 author: "Pranav Arakkal"
 featured: false
 medium: ""
@@ -41,12 +41,12 @@ Each analysis focuses on a team's most immediate needs. Some teams have nine slo
     <span class="team-dek">The batting is there. The bowling around Bumrah has to be rebuilt, and Suryakumar moves up to No. 3.</span>
     <span class="team-meta"><span>Rs 32.60 cr · 9 slots</span><span class="team-go">Read →</span></span>
   </a>
-  <div class="team-card soon" style="--team:#f5b800">
+  <a class="team-card" href="/cricket/csk-auction-analysis-2027/" style="--team:#f5b800">
     <span class="team-part">Part 3</span>
     <span class="team-name">Chennai Super Kings</span>
-    <span class="team-dek">The side is set. The new ball is not.</span>
-    <span class="team-meta"><span>Rs 28.05 cr · 6 slots</span><span class="team-go">Coming soon</span></span>
-  </div>
+    <span class="team-dek">The side is set. The new ball is not: two buys to replace Khaleel and Henry.</span>
+    <span class="team-meta"><span>Rs 28.05 cr · 6 slots</span><span class="team-go">Read →</span></span>
+  </a>
   <div class="team-card soon">
     <span class="team-part">Coming up</span>
     <span class="team-name">Kolkata Knight Riders</span>
