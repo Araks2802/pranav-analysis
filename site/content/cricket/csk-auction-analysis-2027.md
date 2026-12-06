@@ -114,7 +114,7 @@ Spin is the strength of the squad, and Chepauk suits it. At the death, Kamboj an
 
 **1. Jaydev Unadkat, an Indian fast bowler for the new ball.** He is left-arm, like Khaleel. In IPL 2025-26 he went for 9.4 an over in the powerplay and 8.7 at the death, both better than the average quick (9.7 and 10.9). He bowls 57% of his balls on a hard length, at 6.9 an over, which is the length that works at Chepauk. The risk: he is 35 and had a weaker 2026 (13 overs at 10.9). Mumbai need an Indian seamer too, so he may cost more than his Rs 1 cr base.
 
-**2. Adam Milne, an overseas fast bowler.** He replaces Henry. Since November 2024 he has bowled 114 powerplay overs at 7.0 an over, with 33 wickets, against an average of 8.1. He bowls 69% of his balls on a hard length. Use him with the new ball only: he goes for 10.4 at the death, which is Kamboj and Overton's job. The catch: he is 34 and has bowled only three IPL overs in the last two seasons. Base price Rs 2 cr.
+**2. Adam Milne, an overseas fast bowler.** He replaces Henry, mainly away from home. Since November 2024 he has bowled 114 powerplay overs at 7.0 an over, with 33 wickets, against an average of 8.1. He bowls 69% of his balls on a hard length. Use him with the new ball only: he goes for 10.4 at the death, which is Kamboj and Overton's job. At Chepauk, where spin is king, Akeal Hosein should play instead and share the new ball: he went for 8.0 an over in 2026, with 8 wickets in 7 games. The catch: he is 34 and has bowled only three IPL overs in the last two seasons. Base price Rs 2 cr.
 
 For each slot, I looked at five players. Here is who else made the list, and why they are not first choice:
 
@@ -136,14 +136,14 @@ For each slot, I looked at five players. Here is who else made the list, and why
 | 7 | Jamie Overton | Pace, all-rounder |
 | 8 | Noor Ahmad | Wrist spin |
 | 9 | Anshul Kamboj | Pace, death |
-| 10 | **Adam Milne** | New ball (buy) |
+| 10 | Akeal Hosein, or **Adam Milne** (buy) away | Spin at home, pace away |
 | 11 | **Jaydev Unadkat** | New ball (buy) |
 | Impact | Kartik Sharma or Mukesh Choudhary | Bat or bowl |
 
-Is the batting short? Six batters and Overton, who struck at 158 in 2026, are in the XI, and Livingstone and Dube can bowl. When Chennai bat first, Kartik Sharma comes in as the impact player and bats 7, so they have seven batters. When they bowl first, Mukesh adds a seamer. A seventh specialist batter in the XI would cost a seamer, and the new ball is the problem they are buying for.
+Is the batting short? Six batters and Overton, who struck at 158 in 2026, are in the XI, and Livingstone and Dube can bowl. When Chennai bat first, Kartik Sharma comes in as the impact player and bats 7, so they have seven batters. When they bowl first, Mukesh adds a seamer. At Chepauk, Hosein is the fourth overseas player, because spin is king there; away from home, and on pitches that suit pace, Milne takes his place. A seventh specialist batter in the XI would cost a seamer, and the new ball is the problem they are buying for.
 
 ## Verdict
 
-Chennai don't need a rebuild. They need two new-ball bowlers: an Indian left-armer for Khaleel's overs and an overseas quick for Henry's. Unadkat and Milne are the two they must get, and neither should break the Rs 28.05 cr budget, which leaves room for cheap back-ups in the other four slots.
+Chennai don't need a rebuild. They need two new-ball bowlers: an Indian left-armer for Khaleel's overs and an overseas quick for Henry's away from home. At Chepauk, Hosein's spin can do part of that job. Unadkat and Milne are the two they must get, and neither should break the Rs 28.05 cr budget, which leaves room for cheap back-ups in the other four slots.
 
 *The full strategy deck is [here as a PDF](/files/CSK_Auction_Strategy_2027.pdf), and the appendix, with every shortlist in detail, is [here](/files/CSK_Auction_Strategy_2027_Appendix.pdf).*
