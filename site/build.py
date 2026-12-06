@@ -158,6 +158,10 @@ def load_articles():
                 "body_html": html,
                 "related": fm.get("related", []) or [],
                 "medium": fm.get("medium", ""),
+                # unlisted: the page is built, but it only shows up where it is linked (e.g. from a series hub)
+                "unlisted": bool(fm.get("unlisted", False)),
+                "parent": fm.get("parent", ""),
+                "parent_title": fm.get("parent_title", ""),
             })
     # newest first
     articles.sort(key=lambda a: (a["date"] or dt.date.min), reverse=True)
@@ -368,7 +372,7 @@ def related_for(article, all_articles):
     if len(rel) < 3:
         same = [a for a in all_articles
                 if a["section"] == article["section"] and a["slug"] != article["slug"]
-                and a not in rel]
+                and a not in rel and not a.get("unlisted")]
         rel += same[: 3 - len(rel)]
     return rel[:3]
 
@@ -395,7 +399,8 @@ def build(serve=False):
     all_articles.sort(key=lambda a: (a["date"] or dt.date.min), reverse=True)
     # listings use the merged set; article *pages* are built only for local ones.
     articles_local = articles
-    articles = all_articles
+    pages = all_articles                                   # every page gets built
+    articles = [a for a in all_articles if not a.get("unlisted")]   # listings, feeds, featured
 
     # Fresh dist
     if DIST.exists():
@@ -437,7 +442,7 @@ def build(serve=False):
         pages_built.append(f"/{section}/")
 
         # ---- Article pages (local only; Medium posts link out) ----------- #
-        for a in [x for x in sec_articles if not x.get("external")]:
+        for a in [x for x in pages if x["section"] == section and not x.get("external")]:
             write(DIST / section / a["slug"] / "index.html",
                   env.get_template("article.html").render(
                       a=a, meta=meta,
@@ -459,7 +464,7 @@ def build(serve=False):
     sitemap = env.get_template("sitemap.xml").render(base=base, urls=urls, articles=articles)
     write(DIST / "sitemap.xml", sitemap)
     write(DIST / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
-    rss = env.get_template("rss.xml").render(base=base, articles=articles_local[:20])
+    rss = env.get_template("rss.xml").render(base=base, articles=[a for a in articles_local if not a.get("unlisted")][:20])
     write(DIST / "rss.xml", rss)
 
     print(f"Built {len(pages_built)} pages into {DIST}")

@@ -398,3 +398,20 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height
   .article-body table { font-size: 0.85rem; border-radius: 10px; }
   .article-body thead th, .article-body tbody td { padding: 0.65rem 0.75rem; }
 }
+
+/* ---- series hub: one folder card per team ---- */
+.article-parent { margin: 0 0 14px; font-size: .9rem; }
+.article-parent a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+.article-parent a:hover { color: var(--ink); border-color: var(--ink); }
+.team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 2em 0; }
+.article-body a.team-card, .team-card { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line-soft); border-top: 4px solid var(--team, var(--lime));
+  border-radius: var(--radius); padding: 16px 18px 14px; text-decoration: none; color: var(--ink-dim); transition: transform var(--t), border-color var(--t); }
+.article-body a.team-card:hover { transform: translateY(-2px); border-color: var(--team, var(--lime)); }
+.team-card .team-part { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.team-card .team-name { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--ink); line-height: 1.15; margin: 6px 0 6px; }
+.team-card .team-dek { font-size: .92rem; line-height: 1.5; margin: 0 0 12px; flex: 1; }
+.team-card .team-meta { font-size: .8rem; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+.team-card .team-go { color: var(--team-text, var(--lime)); font-weight: 600; }
+.team-card.soon { opacity: .55; border-top-color: var(--line); }
+.team-card.soon .team-go { color: var(--muted); font-weight: 500; }
+@media (max-width: 640px) { .team-grid { grid-template-columns: 1fr; } }

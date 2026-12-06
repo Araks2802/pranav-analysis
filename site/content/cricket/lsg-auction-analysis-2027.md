@@ -10,6 +10,9 @@ cover: "/images/auction_watch_lsg_cover.png"
 cover_alt: "Lucknow Super Giants crest: a white elephant with gold wings and a crown on a maroon background."
 author: "Pranav Arakkal"
 featured: false
+unlisted: true
+parent: "ipl-auction-analysis-2027"
+parent_title: "IPL Auction Analysis 2027: all teams"
 medium: ""
 methodology: >-
   Player numbers are IPL 2025-26 unless stated; players with little IPL data use all T20s since 1 November 2024, and the text
@@ -24,6 +27,7 @@ sources:
   - label: "Cricbuzz: IPL 2027 retentions and releases, purses and slots"
   - label: "IPL auction results, 2008-2026"
 related:
+  - "ipl-auction-analysis-2027"
   - "who-delivers-when-it-matters"
   - "middle-overs-seamer-underappreciated-role"
 ---
