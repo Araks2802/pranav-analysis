@@ -19,7 +19,7 @@ methodology: >-
   says so. Uncapped players are judged on the 2026-27 Syed Mushtaq Ali Trophy only, from the final Cricbuzz tournament
   statistics, because most SMAT games are not in the ball-by-ball data. Phases: powerplay overs 1-6, middle overs 7-15,
   death overs 16-20. The Arun Jaitley Stadium profile uses every IPL match there in 2025-26 against all IPL matches in those
-  seasons. "Us against the visitors" uses all 17 completed DC home games in 2024-26. Squads and purses are from the official
+  seasons. "Us against the visitors" uses all 17 DC home games in 2024-26 (the 2025 tie with Rajasthan counts as a win: Delhi won the super over). Squads and purses are from the official
   retention lists (Cricbuzz, 3 December 2026); the auction pool is the official list of 282 players.
 sources:
   - label: "Ball-by-ball T20 data, IPL 2024-26 and all T20s since November 2024"
@@ -68,7 +68,7 @@ DC have 16 players, four of them from overseas. Rishabh Pant came in from Luckno
 Over the last two IPL seasons, Delhi's home ground has rewarded spin more than almost anywhere:
 
 - Spinners took **42%** of the wickets, against 32% across the IPL.
-- The chasing side won **69%** of games (58% across the IPL).
+- The chasing side won **64%** of games (58% across the IPL).
 - Fast bowlers needed **23** balls for each wicket (19 elsewhere), and went for **15.4** an over when they dropped short.
 
 ![The Arun Jaitley Stadium against the IPL average, 2025-26: share of wickets, runs an over and balls per wicket for pace and spin.](/charts/cricket/dc27_pacespin.png)
@@ -77,7 +77,7 @@ So the ground says: bowl first, play spinners who take wickets, and make sure th
 
 ## Same pitch: where the visitors did better
 
-Delhi won 6 of their 17 completed home games in 2024-26. Against the teams who came to Delhi, on the same pitches, they were behind almost everywhere:
+Delhi won 7 of their 17 home games in 2024-26, one of them, against Rajasthan in 2025, in a super over. Against the teams who came to Delhi, on the same pitches, they were behind almost everywhere:
 
 ![DC home record by season, 2024-26.](/charts/cricket/dc27_record.png)
 
