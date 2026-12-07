@@ -58,11 +58,12 @@ Each analysis focuses on a team's most immediate needs. Some teams have nine slo
     <span class="team-name">Sunrisers Hyderabad</span>
     <span class="team-meta"><span>Rs 40.15 cr · 7 slots</span><span class="team-go">Coming soon</span></span>
   </div>
-  <div class="team-card soon">
-    <span class="team-part">Coming up</span>
+  <a class="team-card" href="/cricket/dc-auction-analysis-2027/" style="--team:#d7262e">
+    <span class="team-part">Part 5</span>
     <span class="team-name">Delhi Capitals</span>
-    <span class="team-meta"><span>Rs 39.50 cr · 9 slots</span><span class="team-go">Coming soon</span></span>
-  </div>
+    <span class="team-dek">A spinner's ground without Kuldeep, and 12 powerplay wickets all season. Hasaranga and Chahar to fix it.</span>
+    <span class="team-meta"><span>Rs 39.50 cr · 9 slots</span><span class="team-go">Read →</span></span>
+  </a>
   <div class="team-card soon">
     <span class="team-part">Coming up</span>
     <span class="team-name">Rajasthan Royals</span>
