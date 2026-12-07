@@ -7,7 +7,7 @@ date: 2026-12-05
 category: "Data Stories"
 tags: ["IPL", "IPL 2027 auction", "Auction Watch", "Mumbai Indians", "MI", "Wankhede"]
 cover: "/images/auction_watch_mi_cover.png"
-cover_alt: "Mumbai Indians logo: a blue, orange and gold swirl with green and orange rings above the words Mumbai Indians, on a dark blue sky."
+cover_alt: "Title slide of the MI auction strategy deck: Mumbai Indians in white on blue, beside the Mumbai Indians logo."
 author: "Pranav Arakkal"
 featured: false
 unlisted: true

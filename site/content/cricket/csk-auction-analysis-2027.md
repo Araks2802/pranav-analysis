@@ -7,7 +7,7 @@ date: 2026-12-06
 category: "Data Stories"
 tags: ["IPL", "IPL 2027 auction", "Auction Watch", "Chennai Super Kings", "CSK", "Chepauk"]
 cover: "/images/auction_watch_csk_cover.png"
-cover_alt: "Chennai Super Kings logo: an orange roaring lion's head beside the words Chennai Super Kings in blue, under a small crown, on a yellow background."
+cover_alt: "Title slide of the CSK auction strategy deck: Chennai Super Kings in navy on yellow, beside the CSK lion logo."
 author: "Pranav Arakkal"
 featured: false
 unlisted: true

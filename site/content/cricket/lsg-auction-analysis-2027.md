@@ -7,7 +7,7 @@ date: 2026-12-04
 category: "Data Stories"
 tags: ["IPL", "IPL 2027 auction", "Auction Watch", "Lucknow Super Giants", "LSG", "Ekana"]
 cover: "/images/auction_watch_lsg_cover.png"
-cover_alt: "Lucknow Super Giants crest: a white elephant with gold wings and a crown on a maroon background."
+cover_alt: "Title slide of the LSG auction strategy deck: Lucknow Super Giants in white on maroon, beside the LSG crest of a white elephant with gold wings."
 author: "Pranav Arakkal"
 featured: false
 unlisted: true
