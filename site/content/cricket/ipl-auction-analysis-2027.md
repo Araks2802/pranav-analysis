@@ -47,11 +47,12 @@ Each analysis focuses on a team's most immediate needs. Some teams have nine slo
     <span class="team-dek">The side is set. The new ball is not: two buys to replace Khaleel and Henry.</span>
     <span class="team-meta"><span>Rs 28.05 cr · 6 slots</span><span class="team-go">Read →</span></span>
   </a>
-  <div class="team-card soon">
-    <span class="team-part">Coming up</span>
+  <a class="team-card" href="/cricket/kkr-auction-analysis-2027/" style="--team:#7b4fc4">
+    <span class="team-part">Part 4</span>
     <span class="team-name">Kolkata Knight Riders</span>
-    <span class="team-meta"><span>Rs 41.65 cr · 8 slots</span><span class="team-go">Coming soon</span></span>
-  </div>
+    <span class="team-dek">The best spin attack in the league. Missing: an opener to go with Allen, and a captain, Hope or Stokes.</span>
+    <span class="team-meta"><span>Rs 41.65 cr · 8 slots</span><span class="team-go">Read →</span></span>
+  </a>
   <div class="team-card soon">
     <span class="team-part">Coming up</span>
     <span class="team-name">Sunrisers Hyderabad</span>
