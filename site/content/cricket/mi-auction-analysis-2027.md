@@ -128,7 +128,7 @@ The finishing is fine. Rutherford struck at 208 at Nos. 6-7 in 2026, and Jacks a
 
 **2. Nitish Rana, for No. 4.** With Suryakumar at 3, Rana bats 4. In IPL 2025-26 he scored at 162 in overs 7-15 and 167 against spin, both well above average (146 and 147). In 2026 alone he went at 182 in the middle overs. He is slow in the powerplay (136), which is why he belongs at 4 and not at the top. LSG need a middle-order batter too, so Mumbai may have to go hard. Base price Rs 50 lakh.
 
-**3. Blessing Muzarabani, an overseas quick.** Corbin Bosch is Mumbai's only overseas seamer. Muzarabani has bowled 98 powerplay overs since November 2024 at 7.2 an over, and 55 at the death at 9.0, both better than the average quick in those games. He bowls 58% of his balls on a hard length. The catch: 135 of his 197 overs are T20Is for Zimbabwe, many against weaker sides, and he has bowled only seven IPL overs. At a Rs 75 lakh base, it is a cheap risk.
+**3. Sonny Baker, an overseas quick.** Corbin Bosch is Mumbai's only overseas seamer. Baker, an English quick, has taken 63 wickets in 137 overs since November 2024, one every 13 balls, against 18 for the average quick in those games. He is also cheaper than average at the death (8.9 an over). The catch: his powerplay economy is just above average (8.4), he has never played in the IPL, and most of his overs are in the Hundred and the T20 Blast. At 24, he is a buy for several seasons. Base price Rs 2 cr.
 
 **4. Abishek Porel, an Indian wicketkeeper.** Both of Mumbai's keepers, Rickelton and de Kock, are from overseas. An Indian keeper means the gloves never cost them an overseas place, and Porel covers the top order too. He is a back-up, not a starter: his strike rate in IPL 2025-26 was 140, below average, and 123 in 2026. Base price Rs 40 lakh.
 
@@ -138,7 +138,7 @@ For each slot, I looked at up to five players. Here is who else made the list, a
 |---|---|---|
 | Indian seamer | Jaydev Unadkat | Avesh Khan (13.0 in the powerplay), Ishant Sharma (38), Tushar Deshpande (expensive), Akash Deep (12.1 an over) |
 | No. 4 | Nitish Rana | Karun Nair (35, small sample), Shahrukh Khan (a finisher; poor 2026), Nehal Wadhera (slower), Abishek Porel (an opener) |
-| Overseas quick | Blessing Muzarabani | Anrich Nortje (11.1 in the IPL), Adam Milne (10.4 at the death), Ottneil Baartman (never played in the IPL), Fazalhaq Farooqi (12.4 in the IPL) |
+| Overseas quick | Sonny Baker | Blessing Muzarabani (mostly T20Is), Adam Milne (10.4 at the death), Ottneil Baartman (34, never played in the IPL), Anrich Nortje (11.1 in the IPL) |
 | Indian keeper | Abishek Porel | SDNV Prasad (uncapped, 73 balls), Rahul Tripathi (36) |
 
 ## The 2027 XI
