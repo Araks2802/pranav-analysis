@@ -39,7 +39,7 @@ related:
 
 Delhi won 7 of their 14 games in 2026, which sounds respectable until you look at where they lost. They won 2 of 7 at home. And in every one of their 7 defeats, home or away, they took one powerplay wicket or none. Across the whole season they took 12 in the first six overs.
 
-Then the bowlers left. Kuldeep Yadav was traded to Lucknow. Mitchell Starc and T Natarajan are not in the auction. Between them, the players who have gone bowled 97 of Delhi's 255 overs last season.
+Then the bowlers left. Kuldeep Yadav was traded to Lucknow and T Natarajan to Sunrisers, and Mitchell Starc is not in the auction. Between them, the players who have gone bowled 97 of Delhi's 255 overs last season.
 
 <div class="stat-row">
   <div class="stat-callout"><div class="stat-value">Rs 39.50 cr</div><div class="stat-label">To spend at the auction</div></div>
@@ -61,7 +61,7 @@ DC have 16 players, four of them from overseas. Rishabh Pant came in from Luckno
 | Pace bowlers (4) | Mukesh Kumar, Kyle Jamieson (overseas), Lungi Ngidi (overseas), Auqib Nabi |
 | Spinners (3) | Vipraj Nigam, Tripurana Vijay, Zeeshan Ansari (traded in) |
 
-**Gone:** Kuldeep Yadav (traded to Lucknow). Mitchell Starc and T Natarajan are not in the auction pool. Pathum Nissanka, Nitish Rana, Karun Nair, Abishek Porel, Dushmantha Chameera, Sahil Parakh and Ajay Mandal were released.
+**Gone:** Kuldeep Yadav (traded to Lucknow) and T Natarajan (traded to Sunrisers Hyderabad). Mitchell Starc is not in the auction pool. Pathum Nissanka, Nitish Rana, Karun Nair, Abishek Porel, Dushmantha Chameera, Sahil Parakh and Ajay Mandal were released.
 
 ## The Arun Jaitley Stadium: a spinner's ground
 
