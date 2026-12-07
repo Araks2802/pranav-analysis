@@ -162,6 +162,6 @@ Jacks plays instead of Rutherford when Mumbai want his off-spin.
 
 ## Verdict
 
-Mumbai don't need a new batting line-up. They need a third seamer for the overs Chahar, Boult and Hardik bowled, a No. 4 so Suryakumar can bat 3, cover for Bosch, and an Indian keeper. Unadkat and Rana are the two they must get. Both should be cheap, which leaves plenty of the Rs 32.60 cr for back-ups.
+Mumbai don't need a new batting line-up. They need a third seamer for the overs Chahar, Boult and Hardik bowled (Unadkat), a No. 4 so Suryakumar can bat 3 (Rana), an overseas quick to cover Bosch (Sonny Baker) and an Indian keeper (Porel). Unadkat and Rana are the two they must get. Both have low base prices (Rs 1 cr and Rs 50 lakh), so even with a bidding war there should be plenty of the Rs 32.60 cr left for back-ups.
 
 *The full strategy deck is [here as a PDF](/files/MI_Auction_Strategy_2027.pdf), and the appendix, with every shortlist in detail, is [here](/files/MI_Auction_Strategy_2027_Appendix.pdf).*
