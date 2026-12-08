@@ -68,7 +68,7 @@ DC have 16 players, four of them from overseas. Rishabh Pant came in from Luckno
 Over the last two IPL seasons, Delhi's home ground has rewarded spin more than almost anywhere:
 
 - Spinners took **42%** of the wickets, against 32% across the IPL.
-- The chasing side won **64%** of games (58% across the IPL).
+- The chasing side won **64%** of games (57% across the IPL).
 - Fast bowlers needed **23** balls for each wicket (19 elsewhere), and went for **15.4** an over when they dropped short.
 
 ![The Arun Jaitley Stadium against the IPL average, 2025-26: share of wickets, runs an over and balls per wicket for pace and spin.](/charts/cricket/dc27b_pacespin.png)

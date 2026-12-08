@@ -1,12 +1,12 @@
 ---
 title: "KKR Auction Analysis 2027"
 slug: "kkr-auction-analysis-2027"
-description: "IPL 2027 Auction Watch, part 4. Kolkata won 5 of 13 in 2026. Their spinners were the best in the league, but the openers kept failing, and Rahane, their opener and captain, has gone. Here is who they should buy, and why."
+description: "IPL 2027 Auction Watch, part 4. Kolkata won 6 of 13 in 2026. Their spinners were the best in the league, but the openers kept failing, and Rahane, their opener and captain, has gone. Here is who they should buy, and why."
 standfirst: "Kolkata have the best spin attack in the IPL and Rs 41.65 crore to spend. What they don't have is a captain or an opener to go with Finn Allen. Part 4 of IPL 2027 Auction Watch."
 date: 2026-12-07
 category: "Data Stories"
 tags: ["IPL", "IPL 2027 auction", "Auction Watch", "Kolkata Knight Riders", "KKR", "Eden Gardens"]
-cover: "/images/auction_watch_kkr_cover.png"
+cover: "/images/auction_watch_kkr_cover_v2.png"
 cover_alt: "Title slide of the KKR auction strategy deck: Kolkata Knight Riders in white on a purple background, with the purse, slots and auction date in gold."
 author: "Pranav Arakkal"
 featured: false
@@ -38,14 +38,14 @@ related:
 >
 > **[See the appendix: KKR auction strategy 2027 (13 slides, PDF) →](/files/KKR_Auction_Strategy_2027_Appendix.pdf)**
 
-Kolkata won 5 of their 13 completed games in 2026 (one was washed out). The bowling in the middle overs was the best in the league: 7.9 an over, against an IPL average of 9.2. The problem was the start. In 6 of their 8 defeats, the openers made 50 or fewer between them.
+Kolkata won 6 of their 13 completed games in 2026 (one was washed out), one of them, at Lucknow, in a super over. The bowling in the middle overs was the best in the league: 7.9 an over, against an IPL average of 9.2. The problem was the start. In 5 of their 7 defeats, the openers made 50 or fewer between them.
 
 Now the man who opened most often, Ajinkya Rahane, has gone. He was also the captain. So Kolkata walk into Goa needing an opener and someone to lead, and they have the money to get both.
 
 <div class="stat-row">
   <div class="stat-callout"><div class="stat-value">Rs 41.65 cr</div><div class="stat-label">To spend at the auction</div></div>
   <div class="stat-callout"><div class="stat-value">8 slots</div><div class="stat-label">3 of them for overseas players</div></div>
-  <div class="stat-callout"><div class="stat-value">5 of 13</div><div class="stat-label">Completed games won in 2026</div></div>
+  <div class="stat-callout"><div class="stat-value">6 of 13</div><div class="stat-label">Completed games won in 2026</div></div>
 </div>
 
 *Auction Watch focuses on the most immediate needs for each team. Kolkata have eight slots, but three buys are what would change the side. The rest can go on cheap back-ups.*
@@ -70,7 +70,7 @@ The bowling barely changes. The players who have left bowled 11 of Kolkata's 257
 
 Over the last two IPL seasons, Eden Gardens has been a ground for batting first and bowling spin:
 
-- The side batting first won **58%** of games, against 42% across the IPL. It is one of the few grounds where setting a total pays.
+- The side batting first won **58%** of games, against 43% across the IPL. It is one of the few grounds where setting a total pays.
 - The average first innings is **184**, eight runs below the IPL average of 192.
 - Spinners went for **8.2** an over in overs 7-15 (8.8 across the IPL).
 - Fast bowlers went for **10.3** an over (9.9 elsewhere), and **14.0** when they dropped short.

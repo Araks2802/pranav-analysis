@@ -71,7 +71,7 @@ Chennai keep most of their bowling: 219 of the 262 overs they bowled in 2026 cam
 Chepauk is slow, it turns, and the team batting second usually wins:
 
 - The average first innings is **176**, 16 runs below the IPL average of 192.
-- The chasing side won **69%** of games there (58% across the IPL).
+- The chasing side won **69%** of games there (57% across the IPL).
 - Spinners went for **7.9** an over in overs 7-15 (8.8 across the IPL).
 - Fast bowlers who hit a good length went for **7.6** an over (8.7 in the IPL).
 

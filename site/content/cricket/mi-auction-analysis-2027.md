@@ -73,7 +73,7 @@ Arshdeep fills part of that: he bowled 53 overs for Punjab last season, 28 of th
 Wankhede is a batting ground, and it plays like one:
 
 - The average first innings is **201**, nine runs above the IPL average of 192.
-- The chasing side won **57%** of games, almost exactly the IPL average (58%). The toss doesn't decide much here.
+- The chasing side won **57%** of games, exactly the IPL average. The toss doesn't decide much here.
 - Fast bowlers who hit a good length took a wicket every **16** balls, against 19 across the IPL.
 - Spinners went for **9.6** an over, against 9.0 elsewhere.
 

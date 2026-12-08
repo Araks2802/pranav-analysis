@@ -69,7 +69,7 @@ Two of those exits matter more than the rest. Pant was their No. 4. Shami bowled
 LSG play seven games a season at Ekana, so start there. Over the last two IPL seasons it has been a low-scoring ground where the team chasing usually wins:
 
 - The average first innings is **182**, ten runs below the IPL average of 192.
-- The chasing side won **71%** of games there (58% across the IPL).
+- The chasing side won **67%** of games there (57% across the IPL).
 - Fast bowlers took **73%** of the wickets (68% across the IPL).
 
 Ekana has a reputation as a spinner's ground, but it hasn't played like one lately. Spinners keep it tight there, but they needed 29 balls for every wicket, against 21 across the league. Fast bowlers who hit a good length went for just 7.7 an over (8.7 in the IPL).
