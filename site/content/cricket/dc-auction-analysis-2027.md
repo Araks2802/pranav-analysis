@@ -71,7 +71,7 @@ Over the last two IPL seasons, Delhi's home ground has rewarded spin more than a
 - The chasing side won **64%** of games (58% across the IPL).
 - Fast bowlers needed **23** balls for each wicket (19 elsewhere), and went for **15.4** an over when they dropped short.
 
-![The Arun Jaitley Stadium against the IPL average, 2025-26: share of wickets, runs an over and balls per wicket for pace and spin.](/charts/cricket/dc27_pacespin.png)
+![The Arun Jaitley Stadium against the IPL average, 2025-26: share of wickets, runs an over and balls per wicket for pace and spin.](/charts/cricket/dc27b_pacespin.png)
 
 So the ground says: bowl first, play spinners who take wickets, and make sure the quicks hit a length. Losing Kuldeep hurts most here.
 
@@ -79,7 +79,7 @@ So the ground says: bowl first, play spinners who take wickets, and make sure th
 
 Delhi won 7 of their 17 home games in 2024-26, one of them, against Rajasthan in 2025, in a super over. Against the teams who came to Delhi, on the same pitches, they were behind almost everywhere:
 
-![DC home record by season, 2024-26.](/charts/cricket/dc27_record.png)
+![DC home record by season, 2024-26.](/charts/cricket/dc27b_record.png)
 
 | At the Arun Jaitley Stadium, 2024-26 | DC | Visitors |
 |---|---|---|
@@ -90,7 +90,7 @@ Delhi won 7 of their 17 home games in 2024-26, one of them, against Rajasthan in
 
 In 2026 it got worse. At home, Delhi scored at 106 against spin; the visitors scored at 163. Delhi's spinners went for 10.1 an over there, the visitors' for 6.6.
 
-![DC's spinners against visiting spinners at the Arun Jaitley Stadium, 2024-26.](/charts/cricket/dc27_spin.png)
+![DC's spinners against visiting spinners at the Arun Jaitley Stadium, 2024-26.](/charts/cricket/dc27b_spin.png)
 
 ## Hole 1: a spinner who takes wickets
 
