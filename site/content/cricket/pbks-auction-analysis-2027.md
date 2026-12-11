@@ -1,12 +1,12 @@
 ---
 title: "PBKS Auction Analysis 2027"
 slug: "pbks-auction-analysis-2027"
-description: "IPL 2027 Auction Watch, part 6. Punjab won their first six games in 2026, then lost six in a row, and in five of those defeats the death overs cost more than average. Arshdeep and Jansen have gone. Here is who they should buy, and why."
-standfirst: "Punjab's batting scored faster than the IPL average in every phase. Their bowling went for more in every phase, and the two bowlers who took the new ball have gone. Part 6 of IPL 2027 Auction Watch."
+description: "IPL 2027 Auction Watch, part 6. Punjab won their first six games in 2026, then lost six in a row. The bowling was better than it looked, but the bowlers who took the new ball and bowled the death have gone. Here is who they should buy, and why."
+standfirst: "Punjab play in high-scoring games, so the IPL average flatters their batting and is unfair on their bowling. The real problem is who has left: players who bowled 111 of their 262 overs. Part 6 of IPL 2027 Auction Watch."
 date: 2026-12-08
 category: "Data Stories"
 tags: ["IPL", "IPL 2027 auction", "Auction Watch", "Punjab Kings", "PBKS", "Mullanpur"]
-cover: "/images/auction_watch_pbks_cover.png"
+cover: "/images/auction_watch_pbks_cover_v2.png"
 cover_alt: "Title slide of the PBKS auction strategy deck: Punjab Kings in white on a red background, beside a white circle with PBKS in red."
 author: "Pranav Arakkal"
 featured: false
@@ -39,9 +39,17 @@ related:
 
 Punjab won their first six games of 2026. Then they lost six in a row, and a team that looked like champions finished with 7 wins from 13 completed games.
 
-The batting did not change much over the season. The bowling did. Punjab's death overs went for 11.9 an over, against an IPL average of 10.7, and in five of their six defeats the last five overs cost more than average.
+At first sight the bowling was the problem: Punjab's death overs went for 11.9 an over, against an IPL average of 10.7. But Punjab's games were high-scoring wherever they played, at Mullanpur and away, so the IPL average is the wrong yardstick. Against the other side on the same pitch, Punjab scored faster than they conceded in every phase:
 
-Now the bowlers have left. Arshdeep Singh has been traded to Mumbai, Marco Jansen has retired from the IPL, and Lockie Ferguson is not in the auction. Between them they bowled 111 of Punjab's 262 overs, and 51 of the 82 powerplay overs.
+| IPL 2026, same games | Punjab scored | Punjab conceded | Difference |
+|---|---|---|---|
+| Powerplay (1-6) | 10.9 | 10.7 | +0.3 |
+| Middle overs (7-15) | 10.0 | 9.5 | +0.4 |
+| Death (16-20) | 12.5 | 12.0 | +0.6 |
+
+The death overs did cost them three games. Against Delhi, Mumbai and Bengaluru, all at home in May, Punjab's last five overs went for 18.2, 15.7 and 13.0 an over, between 2.4 and 6.0 more than the other side managed on the same pitch.
+
+The bigger worry is that the bowlers have left. Arshdeep Singh has been traded to Mumbai, Marco Jansen has retired from the IPL, and Lockie Ferguson is not in the auction. Between them they bowled 111 of Punjab's 262 overs, and 51 of the 82 powerplay overs.
 
 <div class="stat-row">
   <div class="stat-callout"><div class="stat-value">Rs 25.60 cr</div><div class="stat-label">To spend at the auction*</div></div>
@@ -103,7 +111,7 @@ Arshdeep bowled 28 powerplay overs in 2026 at 9.3 an over, with 7 wickets, the b
 
 ## Hole 2: the death
 
-Jansen and Arshdeep bowled the most death overs, 13 each, and both went for 11.8 an over. Bartlett (10.6) and Vyshak (11.3) were next. Against Delhi at home in May, the death overs went for 18.2 an over.
+Jansen and Arshdeep bowled the most death overs, 13 each, and both went for 11.8 an over in high-scoring games. With both gone, the death falls to Bartlett (10.6) and Vyshak (11.3), and the three defeats where the death cost Punjab the game came with that attack.
 
 ## Hole 3: spin
 
@@ -111,13 +119,15 @@ Punjab barely used spin. Spinners bowled 19% of their overs in 2026, against 30%
 
 ## Already covered
 
-The batting. Punjab's openers made 68 runs a game in 2026 at a strike rate of 187. Their Nos. 4-5 made 62 runs a game, against an IPL average of 47, and the finishers scored at 178 (IPL 148). Hardik adds to that: he struck at 173 batting at Nos. 4-5 in IPL 2025-26, against 135 at Nos. 6-7, so he should bat at 5, not lower. Musheer Khan covers No. 3 behind Connolly.
+The batting. Even against the other side on the same pitch, Punjab scored faster in every phase. Their openers made 68 runs a game in 2026 at a strike rate of 187. Their Nos. 4-5 made 62 runs a game, against an IPL average of 47, and the finishers scored at 178 (IPL 148). Hardik adds to that: he struck at 173 batting at Nos. 4-5 in IPL 2025-26, against 135 at Nos. 6-7, so he should bat at 5, not lower. Musheer Khan covers No. 3 behind Connolly.
 
 ## The shopping list
 
 Connolly and Stoinis will play, so two overseas places are open in the XI.
 
 **1. Jaydev Unadkat, Arshdeep's job at both ends.** A left-arm seamer who takes the new ball and comes back at the death. In IPL 2025-26 he went for 9.4 an over in the powerplay and 8.7 at the death, with 15 wickets in 37 overs. Being Indian means both overseas places stay free. The risk: he is 35, he had a poor 2026, and his death sample is small (8 overs). Mumbai, who now have Arshdeep, have looked at him too. Base price Rs 1 crore. If he goes elsewhere, Deepak Chahar can take the new ball.
+
+The exciting young option is **Safvan Patel**, Baroda's left-arm slinger. He went for 7.4 an over in the Syed Mushtaq Ali Trophy before the knockouts, then took 2 for 28 in the semi-final and 3 for 22 in the final, where he was player of the match. He has never played in the IPL and his base price is Rs 30 lakh, so he is worth a bid as the second left-armer even if Punjab get Unadkat.
 
 **2. Riley Meredith, an overseas death bowler.** The Australian quick took 46 death wickets in 70 overs since November 2024, at 9.1 an over, the most of the quicks I looked at. Overall he takes a wicket every 13 balls (93 in 204 overs). The risk: almost none of it is in the IPL, and he bowls the last overs only. Base price Rs 1.5 crore. If he goes elsewhere: Ottneil Baartman or Sonny Baker.
 
@@ -131,7 +141,7 @@ For each need, I looked at up to five players:
 
 | Need | Pick | Also looked at |
 |---|---|---|
-| Indian new ball (left-arm) | Jaydev Unadkat | Deepak Chahar (right-arm; 12.8 at the death), Ishant Sharma (38), Avesh Khan (13.0 in the powerplay), Tushar Deshpande (costly everywhere) |
+| Indian new ball (left-arm) | Jaydev Unadkat | Safvan Patel (left-arm, SMAT final player of the match), Deepak Chahar (right-arm; 12.8 at the death), Ishant Sharma (38), Avesh Khan (13.0 in the powerplay), Tushar Deshpande (costly everywhere) |
 | Overseas death bowler | Riley Meredith | Ottneil Baartman (never in the IPL), Sonny Baker (Mumbai's pick), Blessing Muzarabani (mostly T20Is), Matheesha Pathirana (10.6 at the IPL death) |
 | Overseas spinner | Mujeeb Ur Rahman | Dunith Wellalage (left-arm, like Brar), Wanindu Hasaranga (Delhi's pick), Chris Green (33; 10.0 at the death), AM Ghazanfar (10.0 an over in the IPL) |
 | Back-up seamer | Satyanarayana Raju | Sukhdeep Bajwa (Punjab; 17 wickets at 9.3), M Nidheesh (20 wickets, but 35) |
@@ -155,6 +165,6 @@ For each need, I looked at up to five players:
 
 ## Verdict
 
-Punjab don't need a batter. They need to replace the bowlers who took the new ball and bowled the death, and add a spinner on a ground where spin takes wickets. Unadkat and Meredith are the two they must get, because the death overs are what turned six wins into six defeats. Mujeeb gives them a third spinner who can also bowl early. None of the four should cost much, which matters for a team whose purse depends on a BCCI ruling about Jansen.
+Punjab don't need a batter. They need to replace the bowlers who took the new ball and bowled the death, and add a spinner on a ground where spin takes wickets. Unadkat and Meredith are the two they must get, because between them they replace the overs Arshdeep and Jansen bowled at both ends. Mujeeb gives them a third spinner who can also bowl early. None of the four should cost much, which matters for a team whose purse depends on a BCCI ruling about Jansen.
 
 *The full strategy deck is [here as a PDF](/files/PBKS_Auction_Strategy_2027.pdf), and the appendix, with every shortlist in detail, is [here](/files/PBKS_Auction_Strategy_2027_Appendix.pdf).*
