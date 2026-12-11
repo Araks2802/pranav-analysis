@@ -69,11 +69,12 @@ Each analysis focuses on a team's most immediate needs. Some teams have nine slo
     <span class="team-name">Rajasthan Royals</span>
     <span class="team-meta"><span>Rs 27.05 cr · 6 slots</span><span class="team-go">Coming soon</span></span>
   </div>
-  <div class="team-card soon">
-    <span class="team-part">Coming up</span>
+  <a class="team-card" href="/cricket/pbks-auction-analysis-2027/" style="--team:#c8102e">
+    <span class="team-part">Part 6</span>
     <span class="team-name">Punjab Kings</span>
-    <span class="team-meta"><span>Rs 25.60 cr · 7 slots</span><span class="team-go">Coming soon</span></span>
-  </div>
+    <span class="team-dek">Six wins, then six defeats. The batting is set; the new ball, the death and a third spinner are not.</span>
+    <span class="team-meta"><span>Rs 25.60 cr · 7 slots</span><span class="team-go">Read →</span></span>
+  </a>
   <div class="team-card soon">
     <span class="team-part">Coming up</span>
     <span class="team-name">Royal Challengers Bengaluru</span>
