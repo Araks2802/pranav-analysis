@@ -125,15 +125,17 @@ The batting. Even against the other side on the same pitch, Punjab scored faster
 
 Connolly and Stoinis will play, so two overseas places are open in the XI.
 
-**1. Jaydev Unadkat, Arshdeep's job at both ends.** A left-arm seamer who takes the new ball and comes back at the death. In IPL 2025-26 he went for 9.4 an over in the powerplay and 8.7 at the death, with 15 wickets in 37 overs. Being Indian means both overseas places stay free. The risk: he is 35, he had a poor 2026, and his death sample is small (8 overs). Mumbai, who now have Arshdeep, have looked at him too. Base price Rs 1 crore. If he goes elsewhere, Deepak Chahar can take the new ball.
+**1. Deepak Chahar, for Arshdeep's new-ball overs.** Arshdeep bowled 28 of his 53 overs in the powerplay. Chahar has the best Indian new-ball record in the pool: 50 powerplay overs in IPL 2025-26 at 8.8 an over, with 14 wickets, and 56% of his balls on a hard length, which matters at a ground where short balls go for 14.5 an over. Being Indian keeps the overseas places for Meredith and Mujeeb. The risk: he is a new-ball bowler only, at 12.8 an over at the death, so Meredith and Vyshak bowl the last overs. Delhi want him too. Base price Rs 2 crore; last paid Rs 9.25 crore.
 
-The exciting young option is **Safvan Patel**, Baroda's left-arm slinger. He went for 7.4 an over in the Syed Mushtaq Ali Trophy before the knockouts, then took 2 for 28 in the semi-final and 3 for 22 in the final, where he was player of the match. He has never played in the IPL and his base price is Rs 30 lakh, so he is worth a bid as the second left-armer even if Punjab get Unadkat.
+The exciting young option is **Safvan Patel**, Baroda's left-arm slinger. He went for 7.4 an over in the Syed Mushtaq Ali Trophy before the knockouts, then took 2 for 28 in the semi-final and 3 for 22 in the final, where he was player of the match. He has never played in the IPL and his base price is Rs 30 lakh. He is the fallback if Chahar goes elsewhere, and worth a bid as a left-armer even if he doesn't.
+
+I also looked at **Avesh Khan**. He is a death bowler, not a new-ball one: one wicket in 18 IPL powerplay overs in 2025-26 at 13.0 an over, but 11 wickets in 25 death overs. He is the Indian option at the death if Meredith goes elsewhere.
 
 **2. Riley Meredith, an overseas death bowler.** The Australian quick took 46 death wickets in 70 overs since November 2024, at 9.1 an over, the most of the quicks I looked at. Overall he takes a wicket every 13 balls (93 in 204 overs). The risk: almost none of it is in the IPL, and he bowls the last overs only. Base price Rs 1.5 crore. If he goes elsewhere: Ottneil Baartman or Sonny Baker.
 
-**3. Mujeeb Ur Rahman, an overseas spinner who bowls the powerplay.** The Afghan off-spinner has bowled in all three phases since November 2024: 114 powerplay overs at 7.6 an over with 28 wickets, 112 middle overs at 7.0, and 66 death overs at 7.9. He turns the ball away from left-handers, which Chahal, Brar and Connolly don't. He and Unadkat can share the new ball. The risk: he has bowled 2 IPL overs since 2025, and spin in the powerplay has hardly been tried at Mullanpur (11 overs in 2025-26). Base price Rs 2 crore. If he goes elsewhere: Dunith Wellalage.
+**3. Mujeeb Ur Rahman, an overseas spinner who bowls the powerplay.** The Afghan off-spinner has bowled in all three phases since November 2024: 114 powerplay overs at 7.6 an over with 28 wickets, 112 middle overs at 7.0, and 66 death overs at 7.9. He turns the ball away from left-handers, which Chahal, Brar and Connolly don't. He and Chahar can share the new ball. The risk: he has bowled 2 IPL overs since 2025, and spin in the powerplay has hardly been tried at Mullanpur (11 overs in 2025-26). Base price Rs 2 crore. If he goes elsewhere: Dunith Wellalage.
 
-**4. Satyanarayana Raju, a back-up Indian seamer.** The Andhra seamer was the best bowler in the SMAT: 23 wickets in 11 games at 7.8 an over, a wicket every 11 balls, and player of the tournament. He covers Unadkat, who is 35. Delhi want him too. If he goes, Punjab's own Sukhdeep Bajwa (17 SMAT wickets at 9.3 an over) is the local option. Base price Rs 30 lakh.
+**4. Satyanarayana Raju, a back-up Indian seamer.** The Andhra seamer was the best bowler in the SMAT: 23 wickets in 11 games at 7.8 an over, a wicket every 11 balls, and player of the tournament. He covers Chahar and Vyshak. Delhi want him too. If he goes, Punjab's own Sukhdeep Bajwa (17 SMAT wickets at 9.3 an over) is the local option. Base price Rs 30 lakh.
 
 If the BCCI approves Jansen's release, the third overseas slot should go on a new-ball quick, and Adam Milne (114 powerplay overs at 7.0 since November 2024) is the best of them.
 
@@ -141,7 +143,7 @@ For each need, I looked at up to five players:
 
 | Need | Pick | Also looked at |
 |---|---|---|
-| Indian new ball (left-arm) | Jaydev Unadkat | Safvan Patel (left-arm, SMAT final player of the match), Deepak Chahar (right-arm; 12.8 at the death), Ishant Sharma (38), Avesh Khan (13.0 in the powerplay), Tushar Deshpande (costly everywhere) |
+| Indian new ball | Deepak Chahar | Safvan Patel (left-arm, SMAT final player of the match), Avesh Khan (a death bowler; 13.0 in the powerplay), Tushar Deshpande (costly everywhere), Ishant Sharma (38), Akash Deep (12.1 an over in the IPL) |
 | Overseas death bowler | Riley Meredith | Ottneil Baartman (never in the IPL), Sonny Baker (Mumbai's pick), Blessing Muzarabani (mostly T20Is), Matheesha Pathirana (10.6 at the IPL death) |
 | Overseas spinner | Mujeeb Ur Rahman | Dunith Wellalage (left-arm, like Brar), Wanindu Hasaranga (Delhi's pick), Chris Green (33; 10.0 at the death), AM Ghazanfar (10.0 an over in the IPL) |
 | Back-up seamer | Satyanarayana Raju | Sukhdeep Bajwa (Punjab; 17 wickets at 9.3), M Nidheesh (20 wickets, but 35) |
@@ -158,13 +160,13 @@ For each need, I looked at up to five players:
 | 6 | Marcus Stoinis | No. 6 |
 | 7 | Shashank Singh | Finisher |
 | 8 | **Mujeeb Ur Rahman** | Spin, new ball (buy) |
-| 9 | **Jaydev Unadkat** | New ball, death (buy) |
+| 9 | **Deepak Chahar** | New ball (buy) |
 | 10 | **Riley Meredith** | Death (buy) |
 | 11 | Yuzvendra Chahal | Leg-spin |
 | Impact | Vijaykumar Vyshak or Harpreet Brar | Pace or spin |
 
 ## Verdict
 
-Punjab don't need a batter. They need to replace the bowlers who took the new ball and bowled the death, and add a spinner on a ground where spin takes wickets. Unadkat and Meredith are the two they must get, because between them they replace the overs Arshdeep and Jansen bowled at both ends. Mujeeb gives them a third spinner who can also bowl early. None of the four should cost much, which matters for a team whose purse depends on a BCCI ruling about Jansen.
+Punjab don't need a batter. They need to replace the bowlers who took the new ball and bowled the death, and add a spinner on a ground where spin takes wickets. Chahar and Meredith are the two they must get: Chahar for the new-ball overs Arshdeep bowled, Meredith for the death overs Jansen and Arshdeep shared. Mujeeb gives them a third spinner who can also bowl early, and Safvan Patel is the young left-armer worth a bid either way.
 
 *The full strategy deck is [here as a PDF](/files/PBKS_Auction_Strategy_2027.pdf), and the appendix, with every shortlist in detail, is [here](/files/PBKS_Auction_Strategy_2027_Appendix.pdf).*
